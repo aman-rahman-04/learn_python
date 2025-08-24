@@ -1,0 +1,9 @@
+autopep8
+coverage
+faker
+pandas
+pillow
+psycopg2-binary
+pydantic
+python-dotenv
+requests
